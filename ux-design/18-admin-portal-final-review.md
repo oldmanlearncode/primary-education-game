@@ -33,9 +33,14 @@ Before detailed implementation: conditional authorization policies, last Super A
 - AFR-D04: Figma sync and accessibility/layout QA backlog; no premature full Phase 2 completion.
 
 ## Handoff gate
-12/12 approved layouts, but consolidated prototype and review findings remain OPEN. No product code or approved decision changed. Next: remediation and remaining product UX screens. AP-F02 component baseline created, awaiting review.
+12/12 approved layouts, but consolidated prototype and review findings remain OPEN. No product code or approved decision changed. Next: remediation and remaining product UX screens. AP-F02 component baseline APPROVED (2026-12-02).
 
 
 ## 2026-11-27 — D-070 / UX-GLOBAL-02 / AFR-D01…AFR-D04
 
 **CONFIRMED by user:** all four AFR proposals; especially Progressive Disclosure: “không hiển thị mọi thông tin ngay từ đầu; cho phép người dùng mở chi tiết khi cần”. Global guideline [19 — Progressive Disclosure](./19-global-progressive-disclosure-guidelines.md). AP-F01 review accepted; AP-F02 component baseline delivered for review [20 — Admin UI Components](./20-admin-ui-components.md). AP-F03…08 pending; existing 12 low-fi approvals unchanged; no MVP scope changes or production implementation.
+
+
+## 2026-12-02 — D-071 / AP-F02 approval
+
+**CONFIRMED:** User explicitly approved the AP-F02 showcase and all proposed component baseline patterns (“Tốt rồi, tôi đồng ý tất cả”). AP-F02 is APPROVED at low-fidelity prototype level, including the 18-component catalog described in the conversation, stable table actions, separate status badges, feedback states, confirmation dialogs, progressive disclosure, history and full audit patterns. UX-GLOBAL-01 and UX-GLOBAL-02 remain binding across the project. No production framework selection or visual design freeze; no real MFA/authorization, full browser regression, measured CLS or accessibility audit claimed. AP-F03 Login States & Dashboard Role Variants is next; AP-F04…AP-F08 remain pending. Existing approved screens and MVP boundaries unchanged.
