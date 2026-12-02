@@ -178,3 +178,8 @@ User requested a reason/justification view **at each state transition**, without
 ## 2026-12-02 — D-071 / AP-F02 approval
 
 **CONFIRMED:** User explicitly approved the AP-F02 showcase and all proposed component baseline patterns (“Tốt rồi, tôi đồng ý tất cả”). AP-F02 is APPROVED at low-fidelity prototype level, including the 18-component catalog described in the conversation, stable table actions, separate status badges, feedback states, confirmation dialogs, progressive disclosure, history and full audit patterns. UX-GLOBAL-01 and UX-GLOBAL-02 remain binding across the project. No production framework selection or visual design freeze; no real MFA/authorization, full browser regression, measured CLS or accessibility audit claimed. AP-F03 Login States & Dashboard Role Variants is next; AP-F04…AP-F08 remain pending. Existing approved screens and MVP boundaries unchanged.
+
+
+## AP-F03 — 2026-12-02
+
+[21 — Login States & Dashboard Role Variants](./21-admin-login-dashboard-variants.md): nine login states, four roles plus multi-role fixture, scope-aware dashboard states, using AP-F02 components. **HTML DRAFT / awaiting review; APF03-D01…D04 PROPOSED**. A-01/A-02 original approvals unchanged. No Figma variant updates or production authentication; AP-F04 integration pending.
