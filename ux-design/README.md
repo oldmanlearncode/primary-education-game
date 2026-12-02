@@ -188,3 +188,8 @@ User requested a reason/justification view **at each state transition**, without
 ## 2026-12-02 — D-072 / AP-F03
 
 User: “Ok tôi đồng ý với màn hình đăng nhập quản trị và các đề xuất của ông.” **A-01 login prototype APPROVED; APF03-D01…APF03-D04 CONFIRMED**: nine login states, one permission-adaptive dashboard including multi-role, conditional scope gates, and feedback/progressive-disclosure/layout stability patterns. Dashboard design direction is confirmed through these proposals; the user did not separately state a visual approval of each dashboard variant. Proceed to AP-F04 unified HTML prototype with dashboard variants included for integrated review. No real authentication, authorization, Figma updates, accessibility or CLS QA completed. Existing MVP boundaries and open security policies unchanged.
+
+
+## AP-F04.1 — 2026-12-02
+
+[22 — Unified Admin Portal Prototype](./22-admin-unified-prototype.md): foundation delivered for review, A-01/A-02 adapted, shared Store/Router/Permissions and synthetic audit. AP-F04.2–6 pending. Node logic tests passed; browser navigation blocked in test environment. Existing decisions and MVP scope unchanged.
