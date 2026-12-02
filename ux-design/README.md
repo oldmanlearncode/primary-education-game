@@ -182,4 +182,9 @@ User requested a reason/justification view **at each state transition**, without
 
 ## AP-F03 — 2026-12-02
 
-[21 — Login States & Dashboard Role Variants](./21-admin-login-dashboard-variants.md): nine login states, four roles plus multi-role fixture, scope-aware dashboard states, using AP-F02 components. **HTML DRAFT / awaiting review; APF03-D01…D04 PROPOSED**. A-01/A-02 original approvals unchanged. No Figma variant updates or production authentication; AP-F04 integration pending.
+[21 — Login States & Dashboard Role Variants](./21-admin-login-dashboard-variants.md): nine login states, four roles plus multi-role fixture, scope-aware dashboard states, using AP-F02 components. **Login prototype APPROVED; APF03-D01…D04 CONFIRMED (D-072)**. A-01/A-02 original approvals unchanged. No Figma variant updates or production authentication; AP-F04 integration pending.
+
+
+## 2026-12-02 — D-072 / AP-F03
+
+User: “Ok tôi đồng ý với màn hình đăng nhập quản trị và các đề xuất của ông.” **A-01 login prototype APPROVED; APF03-D01…APF03-D04 CONFIRMED**: nine login states, one permission-adaptive dashboard including multi-role, conditional scope gates, and feedback/progressive-disclosure/layout stability patterns. Dashboard design direction is confirmed through these proposals; the user did not separately state a visual approval of each dashboard variant. Proceed to AP-F04 unified HTML prototype with dashboard variants included for integrated review. No real authentication, authorization, Figma updates, accessibility or CLS QA completed. Existing MVP boundaries and open security policies unchanged.
