@@ -440,3 +440,8 @@ Xem [08 — Consolidated Review](./08-consolidated-review.md) để duyệt tậ
 ## 2026-12-02 — D-071 / AP-F02 approval
 
 **CONFIRMED:** User explicitly approved the AP-F02 showcase and all proposed component baseline patterns (“Tốt rồi, tôi đồng ý tất cả”). AP-F02 is APPROVED at low-fidelity prototype level, including the 18-component catalog described in the conversation, stable table actions, separate status badges, feedback states, confirmation dialogs, progressive disclosure, history and full audit patterns. UX-GLOBAL-01 and UX-GLOBAL-02 remain binding across the project. No production framework selection or visual design freeze; no real MFA/authorization, full browser regression, measured CLS or accessibility audit claimed. AP-F03 Login States & Dashboard Role Variants is next; AP-F04…AP-F08 remain pending. Existing approved screens and MVP boundaries unchanged.
+
+
+## 2026-12-02 — D-072 / AP-F03
+
+User: “Ok tôi đồng ý với màn hình đăng nhập quản trị và các đề xuất của ông.” **A-01 login prototype APPROVED; APF03-D01…APF03-D04 CONFIRMED**: nine login states, one permission-adaptive dashboard including multi-role, conditional scope gates, and feedback/progressive-disclosure/layout stability patterns. Dashboard design direction is confirmed through these proposals; the user did not separately state a visual approval of each dashboard variant. Proceed to AP-F04 unified HTML prototype with dashboard variants included for integrated review. No real authentication, authorization, Figma updates, accessibility or CLS QA completed. Existing MVP boundaries and open security policies unchanged.
