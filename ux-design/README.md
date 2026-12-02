@@ -192,4 +192,9 @@ User: “Ok tôi đồng ý với màn hình đăng nhập quản trị và các
 
 ## AP-F04.1 — 2026-12-02
 
-[22 — Unified Admin Portal Prototype](./22-admin-unified-prototype.md): foundation delivered for review, A-01/A-02 adapted, shared Store/Router/Permissions and synthetic audit. AP-F04.2–6 pending. Node logic tests passed; browser navigation blocked in test environment. Existing decisions and MVP scope unchanged.
+[22 — Unified Admin Portal Prototype](./22-admin-unified-prototype.md): foundation APPROVED (D-073), A-01/A-02 adapted, shared Store/Router/Permissions and synthetic audit. AP-F04.2–6 pending. Node logic tests passed; browser navigation blocked in test environment. Existing decisions and MVP scope unchanged.
+
+
+## 2026-12-02 — D-073 / AP-F04.1 approval
+
+**CONFIRMED by user:** “OK đồng ý với triển khai AP-F04.1 và các đề xuất khác.” AP-F04.1 Application Foundation is **APPROVED at prototype level**; INT-01…INT-08 confirmed for unified prototype integration (single source of truth, reusable components, permission-aware navigation, consistent audit, synthetic state persistence, resettable environment, layout stability, progressive disclosure). Existing D-051/D-062/D-070/D-071/D-072 and MVP scope remain unchanged. Node syntax and 17 logic assertions passed in the preceding delivery; browser smoke test was blocked by environment policy, and browser interaction, accessibility, measured CLS, production security and real backend remain unverified/not implemented. Source ZIP remains a conversation artifact, not committed here. Next: AP-F04.2 Parent Account Operations (A-03…A-07), shared account/invitation mutations, scope-aware views and audit. AP-F04.3–6 and AP-F05–08 remain pending.
