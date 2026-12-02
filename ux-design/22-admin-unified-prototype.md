@@ -1,5 +1,5 @@
 # 22 — AP-F04 Unified Admin Portal Prototype
-2026-12-02 · AP-F04.1 foundation delivered for integrated review; AP-F04.2–6 pending.
+2026-12-02 · AP-F04.1 foundation APPROVED (D-073); AP-F04.2–6 pending.
 
 User instructed: “Tốt hãy giữ các nguyên tắc đã thống nhất trước và triển khai.” Preserve D-051, D-062, D-070, D-071, D-072; no change to existing screen approvals or MVP scope. Integration approach INT-01…08 accepted for prototype work; implementation choices not product architecture decisions.
 
@@ -16,3 +16,8 @@ Node syntax checks passed; logic test has 17 assertions covering demo credential
 
 ## Plan
 AP-F04.2 Parent Account Operations A-03–07, shared mutations and audit; .3 Admin and permissions A-08/09; .4 Audit and support A-10/11; .5 Content quality A-12 V5; .6 integration review. AP-F05 full QA; AP-F06 documentation; AP-F07 Figma; AP-F08 final acceptance.
+
+
+## 2026-12-02 — D-073 / AP-F04.1 approval
+
+**CONFIRMED by user:** “OK đồng ý với triển khai AP-F04.1 và các đề xuất khác.” AP-F04.1 Application Foundation is **APPROVED at prototype level**; INT-01…INT-08 confirmed for unified prototype integration (single source of truth, reusable components, permission-aware navigation, consistent audit, synthetic state persistence, resettable environment, layout stability, progressive disclosure). Existing D-051/D-062/D-070/D-071/D-072 and MVP scope remain unchanged. Node syntax and 17 logic assertions passed in the preceding delivery; browser smoke test was blocked by environment policy, and browser interaction, accessibility, measured CLS, production security and real backend remain unverified/not implemented. Source ZIP remains a conversation artifact, not committed here. Next: AP-F04.2 Parent Account Operations (A-03…A-07), shared account/invitation mutations, scope-aware views and audit. AP-F04.3–6 and AP-F05–08 remain pending.
