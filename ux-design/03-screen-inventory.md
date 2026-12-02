@@ -127,3 +127,8 @@
 
 
 **CURRENT A-12 STATUS (2026-11-27):** V5 HTML LOW-FI **APPROVED**, AW-42…AW-48 **CONFIRMED** under D-069; earlier V3 draft text above is historical. **12/12 Admin Portal low-fi wireframes approved**, Figma A-03…A-12 not yet created. A-12 FUTURE/scope review, no MVP commitment. [Spec](./17-admin-content-quality-operations-wireframe.md).
+
+
+## AP-F03 — 2026-12-02
+
+[21 — Login States & Dashboard Role Variants](./21-admin-login-dashboard-variants.md): nine login states, four roles plus multi-role fixture, scope-aware dashboard states, using AP-F02 components. **HTML DRAFT / awaiting review; APF03-D01…D04 PROPOSED**. A-01/A-02 original approvals unchanged. No Figma variant updates or production authentication; AP-F04 integration pending.
