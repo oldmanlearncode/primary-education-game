@@ -23,6 +23,19 @@ AP-F04.2 Parent Account Operations A-03–07, shared mutations and audit; .3 Adm
 **CONFIRMED by user:** “OK đồng ý với triển khai AP-F04.1 và các đề xuất khác.” AP-F04.1 Application Foundation is **APPROVED at prototype level**; INT-01…INT-08 confirmed for unified prototype integration (single source of truth, reusable components, permission-aware navigation, consistent audit, synthetic state persistence, resettable environment, layout stability, progressive disclosure). Existing D-051/D-062/D-070/D-071/D-072 and MVP scope remain unchanged. Node syntax and 17 logic assertions passed in the preceding delivery; browser smoke test was blocked by environment policy, and browser interaction, accessibility, measured CLS, production security and real backend remain unverified/not implemented. Source ZIP remains a conversation artifact, not committed here. Next: AP-F04.2 Parent Account Operations (A-03…A-07), shared account/invitation mutations, scope-aware views and audit. AP-F04.3–6 and AP-F05–08 remain pending.
 
 
-## AP-F04.2 — 2026-12-02 — DRAFT / awaiting review
+## AP-F04.2 — 2026-12-02 — APPROVED (D-074, 2026-12-03)
 Extended actual AP-F04.1 archive with parent-service.js and parent-operations.js (combined A-03…07 module), shared Store transaction helper, existing Router and UI components. A-03 search/filter/sort/pagination; A-04 email/name/send toggle, duplicate check and partial delivery failure; A-05 details/actions/history; A-06 confirmation modal with reason/acknowledgement and conflict/revocation/network scenarios; A-07 independent account/token/delivery filters, pagination, resend/revoke and send-later. Dashboard counts read shared data; mutation and audit saved together in synthetic Store. Conditional support invitation rights not implemented (deny by default); audit restricted to own role fixture and grant. Restore prior account status and block active/offline suspension in demo are illustrative choices, not final policy. A-03…07 layout adapted, not pixel-identical. AP-F04.3–6 pending. Source in conversation AP-F04.2-source.zip and AP-F04.2-parent-operations.html, not committed as product code.
 Verification: Node syntax checks and 17 foundation + 25 parent assertions passed (service/store scope, duplicate, partial delivery, replacement/revoke, transition, stale revision, errors, persistence/reset). No browser E2E, visual regression, measured CLS or accessibility pass claimed. PAC-01/02/13/14 UI criteria still require browser review; no real email/token/auth/audit backend. Existing approvals remain unchanged.
+
+
+## 2026-12-03 — D-074 / AP-F04.2 approval
+
+**CONFIRMED by user:** “Đồng ý với các thiết kế và đề xuất hiện tại”. AP-F04.2 Parent Account Operations (A-03…A-07) **APPROVED at integrated prototype level**.
+
+| ID | Decision | Status |
+|---|---|---|
+| PAC-D01 | Restore to the prior account status rather than automatically activating an unactivated account. | CONFIRMED |
+| PAC-D02 | Conservatively block suspension during an active or offline unsynced learning session in the prototype; production policy remains OPEN under AD-05. | CONFIRMED (prototype behavior only) |
+| PAC-D03 | Maintain consistency between business mutations and audit events in a shared simulated transaction; actual backend transaction architecture remains OPEN. | CONFIRMED (integration principle) |
+
+Previous delivery reported 42 Node assertions passing; browser E2E, visual regression, accessibility and measured CLS remain pending. PAC-01/02/13/14 still need UI verification. Conditional Support Operator invitation rights not implemented, deny by default. No production backend, real email/token handling or immutable audit. Source remains conversation artifacts, not committed to repository in this step. Existing INT-01…08, UX-GLOBAL-01/02 and MVP scope unchanged. Next AP-F04.3 Admin & Permissions (A-08/A-09), including multi-role, role diff confirmation, MFA simulation, last Super Admin protection, self-edit guard and scoped audit. AP-F04.4–6 and AP-F05–08 pending.
