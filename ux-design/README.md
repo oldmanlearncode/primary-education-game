@@ -214,3 +214,6 @@ User: “Ok tôi đồng ý với màn hình đăng nhập quản trị và các
 | PAC-D03 | Maintain consistency between business mutations and audit events in a shared simulated transaction; actual backend transaction architecture remains OPEN. | CONFIRMED (integration principle) |
 
 Previous delivery reported 42 Node assertions passing; browser E2E, visual regression, accessibility and measured CLS remain pending. PAC-01/02/13/14 still need UI verification. Conditional Support Operator invitation rights not implemented, deny by default. No production backend, real email/token handling or immutable audit. Source remains conversation artifacts, not committed to repository in this step. Existing INT-01…08, UX-GLOBAL-01/02 and MVP scope unchanged. Next AP-F04.3 Admin & Permissions (A-08/A-09), including multi-role, role diff confirmation, MFA simulation, last Super Admin protection, self-edit guard and scoped audit. AP-F04.4–6 and AP-F05–08 pending.
+
+
+**AP-F04.3 (2026-12-03):** A-08/A-09 integrated; DRAFT awaiting review. 81 total Node assertions passed; browser blocked before UI interaction. [22 — Unified Prototype](./22-admin-unified-prototype.md). AP-F04.4 next after review.
