@@ -233,3 +233,6 @@ Existing D-051, AD-01…AD-12, INT-01…08, UX-GLOBAL-01/02 and MVP boundaries r
 
 
 **AP-F04.4–AP-F04.6 (2026-12-04):** all 12 Admin screens integrated; joint review DRAFT. 151 Node assertions and four injected-HTML Chromium smoke scenario groups passed. Full QA pending. AUS-D01/D02, CQU-D01, INT-R01 PROPOSED. [22 — Unified Prototype](./22-admin-unified-prototype.md). A-12 scope unchanged.
+
+
+**AP-F04.4–6 (2026-12-04):** Combined integrated prototype DRAFT; all 12 screen IDs represented; 134 reported Node assertions passed, browser blocked. [22 — Unified Prototype](./22-admin-unified-prototype.md). New proposals pending user review; AP-F05–08 pending.
