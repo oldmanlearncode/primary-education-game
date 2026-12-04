@@ -463,3 +463,16 @@ User: “Ok tôi đồng ý với màn hình đăng nhập quản trị và các
 | PAC-D03 | Maintain consistency between business mutations and audit events in a shared simulated transaction; actual backend transaction architecture remains OPEN. | CONFIRMED (integration principle) |
 
 Previous delivery reported 42 Node assertions passing; browser E2E, visual regression, accessibility and measured CLS remain pending. PAC-01/02/13/14 still need UI verification. Conditional Support Operator invitation rights not implemented, deny by default. No production backend, real email/token handling or immutable audit. Source remains conversation artifacts, not committed to repository in this step. Existing INT-01…08, UX-GLOBAL-01/02 and MVP scope unchanged. Next AP-F04.3 Admin & Permissions (A-08/A-09), including multi-role, role diff confirmation, MFA simulation, last Super Admin protection, self-edit guard and scoped audit. AP-F04.4–6 and AP-F05–08 pending.
+
+
+## 2026-12-04 — D-075 / AP-F04.3 approval
+
+**CONFIRMED by user:** “Ổn ồi ông. Tôi đồng ý các màn hình và các đề xuất của ông.” AP-F04.3 Admin & Permissions (A-08/A-09) **APPROVED at integrated prototype level**.
+
+| ID | Decision | Status |
+|---|---|---|
+| AMP-D01 | Stable demo account identity; resolve current assigned roles from Shared Store and re-evaluate effective authorization. | CONFIRMED |
+| AMP-D02 | Require at least one assigned role in the prototype; require simulated step-up MFA for create Admin, role changes and disable. Empty-role production policy and real MFA implementation remain OPEN. | CONFIRMED (prototype behavior and UX) |
+| AMP-D03 | Version synthetic LocalStorage schema/key when fixtures change; v2 remains isolated from v1, no automatic migration or deletion of old data. | CONFIRMED (prototype strategy) |
+
+Existing D-051, AD-01…AD-12, INT-01…08, UX-GLOBAL-01/02 and MVP boundaries remain unchanged. Previous delivery reported 81 Node assertions passing (17 foundation + 25 parent + 39 admin), syntax and ZIP checks passing; browser smoke blocked before UI interaction. Browser E2E, accessibility, measured CLS, cross-tab synchronization, actual session invalidation, Admin activation and backend authorization remain pending/not implemented. Source remains conversation ZIP/HTML, not committed here. **9/12 screens integrated and approved at prototype level**, not production acceptance. Next: AP-F04.4 Audit & Support (A-10/A-11), including scoped read-only audit search/filter/pagination/detail, support ticket recovery, conditional permissions, no credential exposure or suspension bypass, shared Store/audit consistency. AP-F04.5–6 and AP-F05–08 pending.
